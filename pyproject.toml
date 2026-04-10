@@ -1,0 +1,10 @@
+[project]
+name = "telopy"
+version = "0.1.0"
+description = "economics by simulation..."
+authors = [{name = "telomaton"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["TeloPy", "TeloPy.*"]
+exclude = ["simulations", "simulations.*"]

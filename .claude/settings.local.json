@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/thoma/OneDrive/Documents/telomaton \\(me\\)\")",
+      "Bash(find \"C:\\\\Users\\\\thoma\\\\OneDrive\\\\Documents\\\\telomaton \\(me\\)\" -type f -name \"*.py\")",
+      "Bash(ls -la \"C:\\\\Users\\\\thoma\\\\OneDrive\\\\Documents\\\\telomaton \\(me\\)\\\\TeloPy\\\\engine\\\\models\"\")",
+      "Bash(find '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)' -type d)",
+      "Bash(find '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)/simulations' -type f -name \"*.py\")",
+      "Bash(cat '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)/TeloPy/engine/models/__init__.py')",
+      "Bash(cat '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)/TeloPy/engine/models/crusoe.py')",
+      "Bash(cat '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)/TeloPy/engine/models/cocobanana.py')",
+      "Bash(cat '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)/TeloPy/engine/core/agent_utilities/__init__.py')",
+      "Bash(cat '/c/Users/thoma/OneDrive/Documents/telomaton \\(me\\)/TeloPy/engine/core/agent_utilities/attributes.py')"
+    ]
+  }
+}
